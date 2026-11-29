@@ -6,7 +6,7 @@ import type React from "react";
 
 export const metadata: Metadata = {
 	title: "Dezso Meszaros",
-	description: `Full-stack Product Engineer with ${experience}+ years of experience in building products using TypeScript and a strong passion for UX and interaction design.`,
+	description: `Full-stack Product Engineer with ${experience}+ years of experience in building products using TypeScript and strong focus on UX and interaction design.`,
 	category: "portfolio",
 	openGraph: {
 		type: "website",

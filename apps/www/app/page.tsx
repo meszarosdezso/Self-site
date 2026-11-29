@@ -28,7 +28,7 @@ export default async function Page() {
 				<Snapper>
 					<p className="text-xl leading-8 text-dirt selection:bg-dirt selection:text-midnight">
 						Building products with TypeScript for {experience}+ years, with a
-						strong passion for UX and interaction design.
+						strong focus on UX and interaction design.
 					</p>
 				</Snapper>
 				<Snapper>
